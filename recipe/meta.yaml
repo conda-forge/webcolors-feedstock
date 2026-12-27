@@ -1,4 +1,4 @@
-{% set version = "25.10.0" %}
+{% set version = "26.12.0" %}
 
 package:
   name: webcolors
@@ -6,8 +6,8 @@ package:
 
 source:
   fn: webcolors-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/w/webcolors/webcolors-{{ version }}.tar.gz
-  sha256: 62abae86504f66d0f6364c2a8520de4a0c47b80c03fc3a5f1815fedbef7c19bf
+  url: https://files.pythonhosted.org/packages/source/w/webcolors/webcolors-{{ version }}.tar.gz
+  sha256: eae3e939bd63ad0416a3e10b862fe8a925a2e02feff9ff7be29f593597c9c050
 
 build:
   number: 0
